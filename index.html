@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools by Luis Garcia | Veteran-Built AI Products</title>
+<meta name="description" content="AI-powered tools built by a Navy veteran. Crypto scanners, prompt packs, property calculators, and more. Tools that actually work.">
+<meta property="og:title" content="AI Tools by Luis Garcia">
+<meta property="og:description" content="Veteran-built AI tools that actually make money. From crypto scanning to real estate analysis.">
+<meta property="og:type" content="website">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:linear-gradient(135deg,#0a0a0a 0%,#0d1b2a 50%,#1b2838 100%);color:#e0e0e0;min-height:100vh}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:80px 20px 60px}
+h1{font-size:2.8rem;font-weight:800;background:linear-gradient(90deg,#00d4ff,#7b61ff,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:16px;line-height:1.2}
+.subtitle{font-size:1.15rem;color:#94a3b8;max-width:600px;margin:0 auto;line-height:1.6}
+.badge{display:inline-block;background:rgba(0,212,255,0.15);border:1px solid rgba(0,212,255,0.3);color:#00d4ff;padding:6px 16px;border-radius:20px;font-size:.85rem;margin-bottom:24px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:40px 0}
+.card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:32px;transition:all .3s ease;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:rgba(0,212,255,0.3);box-shadow:0 12px 40px rgba(0,0,0,0.4)}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#00d4ff,#7b61ff);opacity:0;transition:opacity .3s}
+.card:hover::before{opacity:1}
+.price{display:inline-block;padding:4px 12px;border-radius:8px;font-weight:700;font-size:.9rem;margin-bottom:12px}
+.price.paid{background:rgba(0,212,255,0.15);color:#00d4ff}
+.price.free{background:rgba(34,197,94,0.15);color:#22c55e}
+.card h3{font-size:1.35rem;font-weight:700;color:#fff;margin-bottom:8px}
+.card p{color:#94a3b8;line-height:1.6;margin-bottom:20px;font-size:.95rem}
+.cta{display:inline-block;padding:10px 24px;border-radius:10px;font-weight:600;text-decoration:none;font-size:.95rem;transition:all .2s}
+.cta.primary{background:linear-gradient(135deg,#00d4ff,#0099cc);color:#000}
+.cta.primary:hover{box-shadow:0 4px 20px rgba(0,212,255,0.4)}
+.cta.secondary{background:rgba(255,255,255,0.08);color:#e0e0e0;border:1px solid rgba(255,255,255,0.15)}
+.cta.secondary:hover{background:rgba(255,255,255,0.12)}
+.email-section{text-align:center;padding:60px 20px;margin-top:40px}
+.email-section h2{font-size:1.6rem;color:#fff;margin-bottom:8px}
+.email-section p{color:#94a3b8;margin-bottom:24px}
+.email-form{display:flex;gap:10px;max-width:440px;margin:0 auto}
+.email-form input{flex:1;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);color:#fff;font-size:1rem;outline:none}
+.email-form input:focus{border-color:#00d4ff}
+.email-form button{padding:12px 24px;border-radius:10px;border:none;background:linear-gradient(135deg,#7b61ff,#5b3fd4);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;white-space:nowrap}
+.email-form button:hover{box-shadow:0 4px 20px rgba(123,97,255,0.4)}
+footer{text-align:center;padding:40px 20px;color:#64748b;font-size:.85rem;border-top:1px solid rgba(255,255,255,0.06);margin-top:40px}
+footer a{color:#00d4ff;text-decoration:none}
+.stats{display:flex;justify-content:center;gap:48px;padding:20px 0 40px;text-align:center}
+.stat-num{font-size:2rem;font-weight:800;color:#fff}
+.stat-label{font-size:.85rem;color:#64748b;margin-top:4px}
+.success-msg{display:none;color:#22c55e;margin-top:12px;font-size:.9rem}
+@media(max-width:640px){
+  .products{grid-template-columns:1fr}
+  h1{font-size:2rem}
+  .stats{gap:24px}
+  .email-form{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="badge">Built by a U.S. Navy Veteran</div>
+<h1>AI-Powered Tools That Actually Work</h1>
+<p class="subtitle">No hype. No vaporware. Just tools that solve real problems, built by someone who believes AI should make money, not just make noise.</p>
+</header>
+
+<div class="stats">
+<div><div class="stat-num">4</div><div class="stat-label">Live Products</div></div>
+<div><div class="stat-num">50+</div><div class="stat-label">AI Prompts</div></div>
+<div><div class="stat-num">24/7</div><div class="stat-label">AI-Powered</div></div>
+</div>
+
+<div class="products">
+<div class="card">
+<span class="price paid">$29/mo</span>
+<h3>AlphaScanner</h3>
+<p>Real-time crypto unusual activity detection. Volume spikes, whale movements, price anomalies — before the crowd sees them. Built on live CoinGecko data.</p>
+<a href="https://alpha-scanner-theta.vercel.app" class="cta primary" target="_blank">Start Scanning →</a>
+</div>
+
+<div class="card">
+<span class="price paid">$19 one-time</span>
+<h3>AI Agent Prompt Pack</h3>
+<p>50 battle-tested prompts for AI agents. Every prompt tested on production models. Copy, paste, profit. Works with ChatGPT, Claude, and any LLM.</p>
+<a href="https://prompt-pack-site.vercel.app" class="cta primary" target="_blank">Get the Pack →</a>
+</div>
+
+<div class="card">
+<span class="price free">Free</span>
+<h3>Section 8 Property Calculator</h3>
+<p>Analyze Section 8 rental properties instantly. Cap rate, cash-on-cash return, monthly cash flow. Built by a real estate agent who knows the numbers.</p>
+<a href="https://section8-finder.vercel.app" class="cta secondary" target="_blank">Calculate Now →</a>
+</div>
+
+<div class="card">
+<span class="price free">Free to Play</span>
+<h3>NumberCrush</h3>
+<p>Addictive number merge puzzle game. Combine tiles, chase high scores, challenge friends. Simple to learn, impossible to master.</p>
+<a href="https://viral-game-three.vercel.app" class="cta secondary" target="_blank">Play Now →</a>
+</div>
+</div>
+
+<div class="email-section">
+<h2>Get Early Access to New Tools</h2>
+<p>I ship new AI tools every week. Be the first to know.</p>
+<form class="email-form" id="emailForm">
+<input type="email" placeholder="your@email.com" required id="emailInput">
+<button type="submit">Subscribe</button>
+</form>
+<p class="success-msg" id="successMsg">You're in! Watch your inbox.</p>
+</div>
+
+<footer>
+<p>Built with AI by <a href="https://x.com/luij78" target="_blank">@luij78</a> · Navy veteran · Orlando, FL</p>
+</footer>
+</div>
+
+<script>
+document.getElementById('emailForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const email=document.getElementById('emailInput').value;
+  // Store in localStorage for now, wire to API later
+  const emails=JSON.parse(localStorage.getItem('subscribers')||'[]');
+  emails.push({email,ts:new Date().toISOString()});
+  localStorage.setItem('subscribers',JSON.stringify(emails));
+  document.getElementById('successMsg').style.display='block';
+  document.getElementById('emailInput').value='';
+  // TODO: Wire to Resend/Mailgun API
+});
+</script>
+<!-- Google Analytics placeholder -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+</body>
+</html>
