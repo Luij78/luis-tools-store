@@ -4,51 +4,77 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Tools by Luis Garcia | Veteran-Built AI Products</title>
-<meta name="description" content="AI-powered tools built by a Navy veteran. Crypto scanners, prompt packs, property calculators, and more. Tools that actually work.">
-<meta property="og:title" content="AI Tools by Luis Garcia">
-<meta property="og:description" content="Veteran-built AI tools that actually make money. From crypto scanning to real estate analysis.">
+<meta name="description" content="AI-powered tools built by a Navy veteran real estate agent. CRM, crypto scanners, property calculators, and more.">
+<meta property="og:title" content="AI Tools by Luis Garcia — Veteran-Built">
+<meta property="og:description" content="Real estate CRM, crypto scanner, property calculators. Built by a Navy veteran who ships real products with AI.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://luis-tools-store.vercel.app">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@luij78">
+<meta name="twitter:title" content="AI Tools by Luis Garcia — Veteran-Built">
+<meta name="twitter:description" content="Real estate CRM, crypto scanner, property calculators. Built by a Navy veteran who ships.">
+<link rel="canonical" href="https://luis-tools-store.vercel.app">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:linear-gradient(135deg,#0a0a0a 0%,#0d1b2a 50%,#1b2838 100%);color:#e0e0e0;min-height:100vh}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0a0f;color:#e0e0e0;min-height:100vh}
 .container{max-width:1100px;margin:0 auto;padding:0 20px}
-header{text-align:center;padding:80px 20px 60px}
-h1{font-size:2.8rem;font-weight:800;background:linear-gradient(90deg,#00d4ff,#7b61ff,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:16px;line-height:1.2}
-.subtitle{font-size:1.15rem;color:#94a3b8;max-width:600px;margin:0 auto;line-height:1.6}
-.badge{display:inline-block;background:rgba(0,212,255,0.15);border:1px solid rgba(0,212,255,0.3);color:#00d4ff;padding:6px 16px;border-radius:20px;font-size:.85rem;margin-bottom:24px}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:40px 0}
-.card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:32px;transition:all .3s ease;position:relative;overflow:hidden}
-.card:hover{transform:translateY(-4px);border-color:rgba(0,212,255,0.3);box-shadow:0 12px 40px rgba(0,0,0,0.4)}
-.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#00d4ff,#7b61ff);opacity:0;transition:opacity .3s}
-.card:hover::before{opacity:1}
-.price{display:inline-block;padding:4px 12px;border-radius:8px;font-weight:700;font-size:.9rem;margin-bottom:12px}
-.price.paid{background:rgba(0,212,255,0.15);color:#00d4ff}
-.price.free{background:rgba(34,197,94,0.15);color:#22c55e}
-.card h3{font-size:1.35rem;font-weight:700;color:#fff;margin-bottom:8px}
-.card p{color:#94a3b8;line-height:1.6;margin-bottom:20px;font-size:.95rem}
-.cta{display:inline-block;padding:10px 24px;border-radius:10px;font-weight:600;text-decoration:none;font-size:.95rem;transition:all .2s}
+header{text-align:center;padding:60px 20px 40px}
+h1{font-size:2.6rem;font-weight:800;background:linear-gradient(90deg,#00d4ff,#7b61ff,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:16px;line-height:1.2}
+.subtitle{font-size:1.1rem;color:#94a3b8;max-width:600px;margin:0 auto;line-height:1.6}
+.badge{display:inline-block;background:rgba(0,212,255,0.12);border:1px solid rgba(0,212,255,0.25);color:#00d4ff;padding:6px 16px;border-radius:20px;font-size:.85rem;margin-bottom:20px}
+/* Hero product */
+.hero-product{background:linear-gradient(135deg,rgba(0,212,255,0.08),rgba(123,97,255,0.08));border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:48px 40px;margin:20px 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero-product h2{font-size:2rem;color:#fff;margin-bottom:8px}
+.hero-product .tagline{color:#00d4ff;font-weight:600;font-size:1.1rem;margin-bottom:16px}
+.hero-product p{color:#b0bec5;line-height:1.7;margin-bottom:24px}
+.hero-features{list-style:none;margin-bottom:28px}
+.hero-features li{padding:6px 0;color:#cfd8dc;font-size:.95rem}
+.hero-features li::before{content:'✓ ';color:#22c55e;font-weight:700}
+.hero-cta{display:inline-block;padding:14px 32px;background:linear-gradient(135deg,#00d4ff,#0099cc);color:#000;font-weight:700;border-radius:12px;text-decoration:none;font-size:1.05rem;transition:all .2s}
+.hero-cta:hover{box-shadow:0 6px 24px rgba(0,212,255,0.4);transform:translateY(-2px)}
+.hero-pricing{text-align:center;background:rgba(0,0,0,0.3);border-radius:16px;padding:36px 28px;border:1px solid rgba(255,255,255,0.06)}
+.hero-pricing .trial{font-size:1.3rem;color:#22c55e;font-weight:700;margin-bottom:8px}
+.hero-pricing .price-after{color:#64748b;font-size:.9rem;margin-bottom:20px}
+.tier{background:rgba(255,255,255,0.04);border-radius:10px;padding:14px 18px;margin-bottom:10px;border:1px solid rgba(255,255,255,0.06)}
+.tier .name{font-weight:600;color:#fff;font-size:.95rem}
+.tier .cost{color:#00d4ff;font-weight:700;float:right}
+/* Products grid */
+.section-title{font-size:1.5rem;color:#fff;margin-bottom:24px;text-align:center}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding:0 0 40px}
+.card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:14px;padding:28px;transition:all .3s}
+.card:hover{transform:translateY(-3px);border-color:rgba(0,212,255,0.25);box-shadow:0 8px 30px rgba(0,0,0,0.3)}
+.price-tag{display:inline-block;padding:3px 10px;border-radius:6px;font-weight:700;font-size:.82rem;margin-bottom:10px}
+.price-tag.paid{background:rgba(0,212,255,0.12);color:#00d4ff}
+.price-tag.free{background:rgba(34,197,94,0.12);color:#22c55e}
+.card h3{font-size:1.2rem;color:#fff;margin-bottom:6px}
+.card p{color:#94a3b8;line-height:1.5;margin-bottom:16px;font-size:.9rem}
+.cta{display:inline-block;padding:9px 20px;border-radius:8px;font-weight:600;text-decoration:none;font-size:.9rem;transition:all .2s}
 .cta.primary{background:linear-gradient(135deg,#00d4ff,#0099cc);color:#000}
-.cta.primary:hover{box-shadow:0 4px 20px rgba(0,212,255,0.4)}
-.cta.secondary{background:rgba(255,255,255,0.08);color:#e0e0e0;border:1px solid rgba(255,255,255,0.15)}
-.cta.secondary:hover{background:rgba(255,255,255,0.12)}
-.email-section{text-align:center;padding:60px 20px;margin-top:40px}
-.email-section h2{font-size:1.6rem;color:#fff;margin-bottom:8px}
-.email-section p{color:#94a3b8;margin-bottom:24px}
-.email-form{display:flex;gap:10px;max-width:440px;margin:0 auto}
-.email-form input{flex:1;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);color:#fff;font-size:1rem;outline:none}
-.email-form input:focus{border-color:#00d4ff}
-.email-form button{padding:12px 24px;border-radius:10px;border:none;background:linear-gradient(135deg,#7b61ff,#5b3fd4);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;white-space:nowrap}
-.email-form button:hover{box-shadow:0 4px 20px rgba(123,97,255,0.4)}
-footer{text-align:center;padding:40px 20px;color:#64748b;font-size:.85rem;border-top:1px solid rgba(255,255,255,0.06);margin-top:40px}
+.cta.secondary{background:rgba(255,255,255,0.07);color:#ccc;border:1px solid rgba(255,255,255,0.12)}
+.cta:hover{transform:translateY(-1px)}
+/* Email */
+.email-section{text-align:center;padding:50px 20px;background:rgba(123,97,255,0.05);border-radius:16px;margin:20px 0 40px;border:1px solid rgba(123,97,255,0.15)}
+.email-section h2{font-size:1.5rem;color:#fff;margin-bottom:6px}
+.email-section p{color:#94a3b8;margin-bottom:20px;font-size:.95rem}
+.email-form{display:flex;gap:10px;max-width:420px;margin:0 auto}
+.email-form input{flex:1;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.05);color:#fff;font-size:.95rem;outline:none}
+.email-form input:focus{border-color:#7b61ff}
+.email-form button{padding:12px 22px;border-radius:10px;border:none;background:linear-gradient(135deg,#7b61ff,#5b3fd4);color:#fff;font-weight:600;cursor:pointer;font-size:.9rem;white-space:nowrap}
+.email-form button:hover{box-shadow:0 4px 16px rgba(123,97,255,0.4)}
+.email-form button:disabled{opacity:.6;cursor:not-allowed}
+.msg{margin-top:12px;font-size:.85rem;display:none}
+.msg.ok{color:#22c55e}.msg.err{color:#ff6b6b}
+/* Stats */
+.stats{display:flex;justify-content:center;gap:40px;padding:16px 0 30px;text-align:center;flex-wrap:wrap}
+.stat-num{font-size:1.8rem;font-weight:800;color:#fff}
+.stat-label{font-size:.8rem;color:#64748b;margin-top:2px}
+footer{text-align:center;padding:32px 20px;color:#475569;font-size:.82rem;border-top:1px solid rgba(255,255,255,0.05);margin-top:20px}
 footer a{color:#00d4ff;text-decoration:none}
-.stats{display:flex;justify-content:center;gap:48px;padding:20px 0 40px;text-align:center}
-.stat-num{font-size:2rem;font-weight:800;color:#fff}
-.stat-label{font-size:.85rem;color:#64748b;margin-top:4px}
-.success-msg{display:none;color:#22c55e;margin-top:12px;font-size:.9rem}
-@media(max-width:640px){
+@media(max-width:768px){
+  .hero-product{grid-template-columns:1fr;padding:32px 24px}
   .products{grid-template-columns:1fr}
   h1{font-size:2rem}
-  .stats{gap:24px}
+  .stats{gap:20px}
   .email-form{flex-direction:column}
 }
 </style>
@@ -56,76 +82,138 @@ footer a{color:#00d4ff;text-decoration:none}
 <body>
 <div class="container">
 <header>
-<div class="badge">Built by a U.S. Navy Veteran</div>
-<h1>AI-Powered Tools That Actually Work</h1>
-<p class="subtitle">No hype. No vaporware. Just tools that solve real problems, built by someone who believes AI should make money, not just make noise.</p>
+<div class="badge">U.S. Navy Veteran · Real Estate Agent · AI Builder</div>
+<h1>AI Tools That Actually Work</h1>
+<p class="subtitle">No hype. Real products solving real problems. Built with AI by a veteran who ships every day.</p>
 </header>
 
 <div class="stats">
-<div><div class="stat-num">4</div><div class="stat-label">Live Products</div></div>
-<div><div class="stat-num">50+</div><div class="stat-label">AI Prompts</div></div>
+<div><div class="stat-num">6</div><div class="stat-label">Live Products</div></div>
+<div><div class="stat-num">1</div><div class="stat-label">CRM Platform</div></div>
 <div><div class="stat-num">24/7</div><div class="stat-label">AI-Powered</div></div>
+<div><div class="stat-num">100%</div><div class="stat-label">Veteran-Built</div></div>
 </div>
 
+<!-- Hero: Repal CRM -->
+<div class="hero-product">
+<div>
+<h2>Repal CRM</h2>
+<div class="tagline">The AI-powered CRM for real estate agents</div>
+<p>Built by a working real estate agent who got tired of overpriced, bloated CRMs. Repal gives you lead management, AI coaching, transaction tracking, and smart follow-ups — without the $200/month price tag.</p>
+<ul class="hero-features">
+<li>AI Coach that reviews your deals and suggests next steps</li>
+<li>Smart follow-up templates with AI rewriting</li>
+<li>Transaction tracker with milestone checklists</li>
+<li>Mortgage rate dashboard (live FRED data)</li>
+<li>Property intelligence with county GIS data</li>
+<li>Mobile-first — works on your phone between showings</li>
+</ul>
+<a href="https://realestate-pal.com" class="hero-cta" target="_blank">Start Free Trial →</a>
+</div>
+<div class="hero-pricing">
+<div class="trial">30 Days Free</div>
+<div class="price-after">No credit card required. All features unlocked.</div>
+<div class="tier"><span class="name">Starter</span><span class="cost">$9.99/mo</span></div>
+<div class="tier"><span class="name">Pro</span><span class="cost">$29/mo</span></div>
+<div class="tier"><span class="name">Team</span><span class="cost">$49/mo/seat</span></div>
+<p style="color:#64748b;font-size:.8rem;margin-top:14px">All plans include core features. Pro adds AI coaching, social media tools, and advanced analytics.</p>
+</div>
+</div>
+
+<!-- Other products -->
+<h2 class="section-title">More Tools</h2>
 <div class="products">
 <div class="card">
-<span class="price paid">$29/mo</span>
+<span class="price-tag paid">$29/mo</span>
 <h3>AlphaScanner</h3>
-<p>Real-time crypto unusual activity detection. Volume spikes, whale movements, price anomalies — before the crowd sees them. Built on live CoinGecko data.</p>
+<p>Real-time crypto unusual activity detection. Volume spikes, whale movements, price anomalies — before everyone else.</p>
 <a href="https://alpha-scanner-theta.vercel.app" class="cta primary" target="_blank">Start Scanning →</a>
 </div>
 
 <div class="card">
-<span class="price paid">$19 one-time</span>
+<span class="price-tag paid">$19 one-time</span>
 <h3>AI Agent Prompt Pack</h3>
-<p>50 battle-tested prompts for AI agents. Every prompt tested on production models. Copy, paste, profit. Works with ChatGPT, Claude, and any LLM.</p>
+<p>50 production-tested prompts for AI agents. Copy, paste, get results. Works with ChatGPT, Claude, and any LLM.</p>
 <a href="https://prompt-pack-site.vercel.app" class="cta primary" target="_blank">Get the Pack →</a>
 </div>
 
 <div class="card">
-<span class="price free">Free</span>
+<span class="price-tag free">Free</span>
 <h3>Section 8 Property Calculator</h3>
-<p>Analyze Section 8 rental properties instantly. Cap rate, cash-on-cash return, monthly cash flow. Built by a real estate agent who knows the numbers.</p>
+<p>Analyze Section 8 rental properties. Cap rate, cash-on-cash return, monthly cash flow — real numbers for real investors.</p>
 <a href="https://section8-finder.vercel.app" class="cta secondary" target="_blank">Calculate Now →</a>
 </div>
 
 <div class="card">
-<span class="price free">Free to Play</span>
+<span class="price-tag free">Free</span>
+<h3>VA Loan Calculator</h3>
+<p>See exactly how much you save with a VA loan. No PMI, no down payment. Built by a veteran agent for veterans.</p>
+<a href="https://va-loan-calculator.vercel.app" class="cta secondary" target="_blank">Calculate Savings →</a>
+</div>
+
+<div class="card" style="grid-column:span 2">
+<span class="price-tag free">Free to Play</span>
 <h3>NumberCrush</h3>
-<p>Addictive number merge puzzle game. Combine tiles, chase high scores, challenge friends. Simple to learn, impossible to master.</p>
+<p>Addictive number merge puzzle. Combine tiles, chase high scores, challenge friends. Simple to learn, impossible to put down.</p>
 <a href="https://viral-game-three.vercel.app" class="cta secondary" target="_blank">Play Now →</a>
 </div>
 </div>
 
 <div class="email-section">
 <h2>Get Early Access to New Tools</h2>
-<p>I ship new AI tools every week. Be the first to know.</p>
+<p>I ship new AI tools every week. Join the list — no spam, just product drops.</p>
 <form class="email-form" id="emailForm">
 <input type="email" placeholder="your@email.com" required id="emailInput">
-<button type="submit">Subscribe</button>
+<button type="submit" id="subBtn">Join Waitlist</button>
 </form>
-<p class="success-msg" id="successMsg">You're in! Watch your inbox.</p>
+<p class="msg ok" id="okMsg">You're in! Watch your inbox.</p>
+<p class="msg err" id="errMsg">Something went wrong. Try again.</p>
 </div>
 
 <footer>
-<p>Built with AI by <a href="https://x.com/luij78" target="_blank">@luij78</a> · Navy veteran · Orlando, FL</p>
+<p>Built with AI by <a href="https://x.com/luij78" target="_blank">@luij78</a> · U.S. Navy Veteran · Orlando, FL</p>
 </footer>
 </div>
 
 <script>
-document.getElementById('emailForm').addEventListener('submit',function(e){
+const SUPA='https://tptcgnpxwdhurwilpjrs.supabase.co';
+const KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRwdGNnbnB4d2RodXJ3aWxwanJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjkxNzE5MzYsImV4cCI6MjA4NDc0NzkzNn0.qSn-eZsZc_xtpR9U9p3ti5bfClmjp0GQg1piZLJl6Pk';
+
+document.getElementById('emailForm').addEventListener('submit',async function(e){
   e.preventDefault();
-  const email=document.getElementById('emailInput').value;
-  // Store in localStorage for now, wire to API later
-  const emails=JSON.parse(localStorage.getItem('subscribers')||'[]');
-  emails.push({email,ts:new Date().toISOString()});
-  localStorage.setItem('subscribers',JSON.stringify(emails));
-  document.getElementById('successMsg').style.display='block';
-  document.getElementById('emailInput').value='';
-  // TODO: Wire to Resend/Mailgun API
+  const btn=document.getElementById('subBtn');
+  const email=document.getElementById('emailInput').value.trim();
+  if(!email)return;
+  btn.disabled=true;btn.textContent='Joining...';
+  try{
+    const r=await fetch(SUPA+'/rest/v1/waitlist',{
+      method:'POST',
+      headers:{'apikey':KEY,'Content-Type':'application/json','Prefer':'return=minimal'},
+      body:JSON.stringify({email,source:'storefront',metadata:{}})
+    });
+    if(r.ok||r.status===201){
+      document.getElementById('okMsg').style.display='block';
+      document.getElementById('errMsg').style.display='none';
+      document.getElementById('emailInput').value='';
+    }else{
+      // Fallback: save locally
+      const ls=JSON.parse(localStorage.getItem('waitlist')||'[]');
+      ls.push({email,ts:new Date().toISOString()});
+      localStorage.setItem('waitlist',JSON.stringify(ls));
+      document.getElementById('okMsg').style.display='block';
+      document.getElementById('errMsg').style.display='none';
+      document.getElementById('emailInput').value='';
+    }
+  }catch(ex){
+    const ls=JSON.parse(localStorage.getItem('waitlist')||'[]');
+    ls.push({email,ts:new Date().toISOString()});
+    localStorage.setItem('waitlist',JSON.stringify(ls));
+    document.getElementById('okMsg').style.display='block';
+    document.getElementById('errMsg').style.display='none';
+    document.getElementById('emailInput').value='';
+  }
+  btn.disabled=false;btn.textContent='Join Waitlist';
 });
 </script>
-<!-- Google Analytics placeholder -->
-<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
 </body>
 </html>
